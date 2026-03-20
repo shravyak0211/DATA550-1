@@ -15,6 +15,8 @@ text for yet another commit.
 
 __Here is some text on the test branch__.
 
+__Here is some more text on the test branch__.
+
 #My second commit
 
 Here is more text that will be added in my second commit.
